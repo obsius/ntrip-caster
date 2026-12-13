@@ -1,0 +1,48 @@
+{
+	"name": "ntrip-caster",
+	"version": "0.0.0",
+	"description": "An NTRIP caster.",
+	"homepage": "https://github.com/obsius/freentrip.com",
+	"author": "Jeff Seaman <mr.jeffrey.seaman@gmail.com> (https://www.transitwinds.com)",
+	"license": "MIT",
+	"main": "lib/index.js",
+	"files": [
+		"/lib"
+	],
+	"scripts": {
+		"prepare": "rollup -c",
+		"start": "babel-node examples/caster.js"
+	},
+	"devDependencies": {
+		"@babel/core": "^7.15.0",
+		"@babel/node": "^7.14.9",
+		"@babel/plugin-proposal-class-properties": "^7.14.5",
+		"@babel/preset-env": "^7.15.0",
+		"@rollup/plugin-node-resolve": "^15.2.3",
+		"nodemon": "^2.0.12",
+		"rollup": "^2.56.2",
+		"rollup-plugin-babel": "^4.4.0"
+	},
+	"babel": {
+		"plugins": [
+			"@babel/plugin-proposal-class-properties"
+		],
+		"presets": [
+			[
+				"@babel/preset-env",
+				{
+					"targets": {
+						"node": "current"
+					}
+				}
+			]
+		]
+	},
+	"keywords": [
+		"ntrip",
+		"rtcm",
+		"gps",
+		"stream",
+		"server"
+	]
+}
